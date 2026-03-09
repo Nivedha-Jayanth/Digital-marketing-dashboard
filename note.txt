@@ -1,0 +1,5 @@
+Completion % = DIVIDE([Total_delivered_deliverables],[Total_planned_deliverables])*100
+
+Included status column in existing dataset using calculated column DAX formula - 
+
+Status = IF(Data[Delivered (Weekly)]>=Data[Planned (Weekly)],"On track","Delayed")
